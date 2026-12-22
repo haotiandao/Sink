@@ -34,8 +34,8 @@
   "kv_namespaces": [
     {
       "binding": "KV",
-      "preview_id": "c3ba9fa8903c41d6b03aed58a64ee662",
-      "id": "c3ba9fa8903c41d6b03aed58a64ee662" // production KV
+      "preview_id": "da444a4f2e2f40c087f3b8b98343ede5",
+      "id": "da444a4f2e2f40c087f3b8b98343ede5" // production KV
     }
   ],
   "triggers": {
