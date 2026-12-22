@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "sink",
-  "main": ".output/server/index.mjs",
+  "main": ".output/server/worker.mjs",
   "assets": {
     "binding": "ASSETS",
     "directory": ".output/public",

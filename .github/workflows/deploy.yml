@@ -30,8 +30,14 @@ jobs:
       - name: Build
         run: pnpm run build
 
+      - name: Bundle Worker
+        run: |
+          npx esbuild .output/server/index.mjs \
+            --bundle --format=esm --platform=neutral \
+            --external:node:* --external:cloudflare:* \
+            --outfile=.output/server/worker.mjs
       - name: Deploy Worker
-        run: npx wrangler@latest deploy
+        run: npx wrangler deploy --no-bundle
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
